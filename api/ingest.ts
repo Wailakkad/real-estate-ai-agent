@@ -1,7 +1,7 @@
 import { VercelRequest, VercelResponse } from "@vercel/node";
-import { supabase } from "../server/lib/supabase";
-import { getEmbedding } from "../server/lib/nvidiaEmbeddings";
-import { splitTextIntoChunks } from "../server/lib/textSplitter";
+import { supabase } from "./lib/supabase";
+import { getEmbedding } from "./lib/nvidiaEmbeddings";
+import { splitTextIntoChunks } from "./lib/textSplitter";
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method !== "POST") {
