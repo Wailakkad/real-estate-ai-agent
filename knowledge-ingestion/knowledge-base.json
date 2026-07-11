@@ -1,0 +1,152 @@
+[
+  {
+    "category": "company_overview",
+    "source": "about",
+    "content": "Horizon Estate is a luxury real estate brand specializing in high-end residential properties, including villas, penthouses, and gated-community homes. We focus on properties with premium finishes, smart home technology, and strong long-term investment value. Our team handles the full journey from first inquiry to closing, including private viewings, negotiation support, and after-sale concierge services."
+  },
+  {
+    "category": "services",
+    "source": "about",
+    "content": "Horizon Estate offers: property sales and rentals, private guided viewings, investment consultation for buyers, home-staging advice for sellers, and a concierge service for international/relocating clients including help with paperwork and local logistics."
+  },
+  {
+    "category": "listings",
+    "source": "properties",
+    "content": "Property: Sunset Villa Estate. Type: 4-bedroom luxury villa. Price: $650,000. Location: Coastal Ridge community. Size: 4,200 sq ft, 0.5 acre lot. Features: private pool, smart home automation, home theater, 3-car garage, panoramic ocean views. Status: available. Viewings by appointment."
+  },
+  {
+    "category": "listings",
+    "source": "properties",
+    "content": "Property: The Meridian Penthouse. Type: 3-bedroom penthouse. Price: $890,000. Location: Downtown Horizon Tower, Floor 32. Size: 2,800 sq ft plus 600 sq ft private terrace. Features: floor-to-ceiling windows, private elevator access, rooftop pool access, concierge desk, 2 parking spaces. Status: available."
+  },
+  {
+    "category": "listings",
+    "source": "properties",
+    "content": "Property: Willowbrook Family Home. Type: 5-bedroom detached house. Price: $480,000. Location: Willowbrook gated community. Size: 3,600 sq ft, 0.3 acre lot. Features: home office, finished basement, community clubhouse and playground access, 2-car garage. Status: available."
+  },
+  {
+    "category": "listings",
+    "source": "properties",
+    "content": "Property: Cascade Heights Villa. Type: 3-bedroom villa. Price: $450,000. Location: Cascade Heights community. Size: 2,600 sq ft. Features: private garden, smart lighting and security system, community pool and gym access, 2-car garage. Status: available. Entry-level tier in our luxury villa range."
+  },
+  {
+    "category": "amenities",
+    "source": "properties",
+    "content": "Most Horizon Estate gated communities include: 24/7 security and gated entry, community pool and fitness center, landscaped common areas, and on-site property management. Higher-tier properties add private pools, home theaters, and smart home automation systems (lighting, climate, security controllable via app)."
+  },
+  {
+    "category": "process",
+    "source": "buying_process",
+    "content": "Buying process at Horizon Estate: 1) Initial consultation to understand budget and preferences. 2) Curated shortlist of matching properties. 3) Private guided viewings, in person or virtual. 4) Offer and negotiation support from our team. 5) Coordination with legal/title services for closing. 6) Move-in concierge support including utility setup guidance. Typical timeline from first viewing to closing is 30-60 days depending on financing."
+  },
+  {
+    "category": "process",
+    "source": "viewing_booking",
+    "content": "Property viewings are available Tuesday through Saturday, 9:00 AM to 5:00 PM, by appointment. Same-week viewing slots are usually available. Virtual video-call viewings can be arranged for out-of-town or international buyers. To book, clients provide their name, contact details, and preferred date/time, and a specific property of interest."
+  },
+  {
+    "category": "pricing_financing",
+    "source": "pricing",
+    "content": "Horizon Estate properties currently range from $450,000 to $890,000 depending on size, location, and finish level. We do not provide direct financing, but can refer clients to partner mortgage brokers for pre-approval. A typical down payment requirement from lenders is 10-20% of purchase price, though this varies by buyer and lender."
+  },
+  {
+    "category": "policies",
+    "source": "policies",
+    "content": "Horizon Estate requires proof of funds or mortgage pre-approval before scheduling in-person viewings of properties above $500,000. Reservation deposits (typically $5,000-$10,000, applied to the purchase price) may be requested to hold a property off-market during final negotiation. Deposits are refundable if the sale does not close due to failed inspection or financing contingencies, per the signed agreement terms."
+  },
+  {
+    "category": "faq",
+    "source": "faq",
+    "content": "FAQ: Do you handle rentals as well as sales? Yes, Horizon Estate manages both sales and long-term rental listings for select properties in our portfolio; ask our concierge for current rental availability."
+  },
+  {
+    "category": "faq",
+    "source": "faq",
+    "content": "FAQ: Can international buyers purchase property through Horizon Estate? Yes, we regularly assist international and relocating clients, including virtual viewings, remote paperwork coordination, and referrals to immigration/legal advisors where relevant."
+  },
+  {
+    "category": "faq",
+    "source": "faq",
+    "content": "FAQ: Are the listed prices negotiable? Listed prices reflect current market valuation; our team supports offer negotiation on behalf of buyers, and outcomes depend on seller circumstances and market conditions at the time."
+  },
+  {
+    "category": "faq",
+    "source": "faq",
+    "content": "FAQ: What is included in the concierge service? Our concierge service includes coordination of viewings, connections to trusted moving/legal/mortgage partners, and post-purchase support such as help setting up utilities or local services for relocating clients."
+  },
+  {
+    "category": "trust",
+    "source": "testimonials_summary",
+    "content": "Horizon Estate has supported over 200 luxury home transactions, with clients frequently citing our transparent communication, curated property matches, and smooth closing coordination as key reasons for choosing us over other agencies."
+  },
+  {
+    "category": "contact",
+    "source": "contact",
+    "content": "To reach Horizon Estate directly: use the contact form on the website, or request a callback through the AI concierge chat by leaving your name, email, and phone number along with what you're interested in. Our team typically responds within one business day."
+  },
+  {
+    "category": "listings",
+    "source": "properties",
+    "content": "Property: Horizon Marina Villa. Type: 4-bedroom 3-bathroom 320 m² luxury property. Price: $1,248,000. Location: Dubai Marina, UAE. Description: A stunning contemporary villa offering panoramic marina views, premium finishes throughout, private pool and landscaped garden. Ideal for discerning buyers seeking luxury waterfront living.. Features: Private Pool, Smart Home, Sea View, 2 Parking. Status: For Sale. Viewings by appointment. Contact Horizon Estate for more details.."
+  },
+  {
+    "category": "listings",
+    "source": "properties",
+    "content": "Property: Sky Residences Penthouse. Type: 5-bedroom 4-bathroom 480 m² luxury property. Price: $2,850,000. Location: Downtown Dubai, UAE. Description: An extraordinary penthouse with breathtaking city skyline views, bespoke interiors, and rooftop terrace access.. Features: Rooftop Terrace, Concierge, City View, 3 Parking. Status: For Sale. Viewings by appointment. Contact Horizon Estate for more details.."
+  },
+  {
+    "category": "listings",
+    "source": "properties",
+    "content": "Property: Elite Beachfront Mansion. Type: 6-bedroom 7-bathroom 750 m² luxury property. Price: $5,400,000. Location: Palm Jumeirah, Dubai. Description: An ultra-exclusive beachfront mansion with private beach access, custom infinity pool, cinema room, and luxury finishes.. Features: Beachfront, Infinity Pool, Private Cinema, Smart Security. Status: For Sale. Viewings by appointment. Contact Horizon Estate for more details.."
+  },
+  {
+    "category": "listings",
+    "source": "properties",
+    "content": "Property: Oasis Modern Estate. Type: 5-bedroom 5-bathroom 520 m² luxury property. Price: $3,150,000. Location: Al Barari, Dubai. Description: A beautiful oasis surrounded by lush greenery, featuring high ceilings, open-plan layouts, floor-to-ceiling windows, and smart automation.. Features: Green Surroundings, High Ceilings, Solar Panels, Gym Room. Status: For Sale. Viewings by appointment. Contact Horizon Estate for more details.."
+  },
+  {
+    "category": "listings",
+    "source": "properties",
+    "content": "Property: Sanctuary Heights Villa. Type: 6-bedroom 6-bathroom 680 m² luxury property. Price: $4,890,000. Location: Emirates Hills, Dubai. Description: A prestigious elevated estate overlooking the golf course, with high-end designer furniture, grand foyer, and expansive terraces.. Features: Golf Course View, Grand Foyer, Expansive Terrace, Wine Cellar. Status: For Sale. Viewings by appointment. Contact Horizon Estate for more details.."
+  },
+  {
+    "category": "trust",
+    "source": "testimonials",
+    "content": "James Thornton, a First-time Buyer said: \"The team guided us through every step of purchasing our first luxury apartment. Truly professional and transparent from day one.\" Their story reflects the trusted, transparent service Horizon Estate provides to every client."
+  },
+  {
+    "category": "trust",
+    "source": "testimonials",
+    "content": "Elena Vasquez, a Property Seller said: \"Sold my downtown penthouse in under two weeks at asking price. The marketing strategy and network they have is unmatched.\" Their story reflects the trusted, transparent service Horizon Estate provides to every client."
+  },
+  {
+    "category": "trust",
+    "source": "testimonials",
+    "content": "David Okafor, a Luxury Home Buyers said: \"Their knowledge of off-market listings saved us months of searching. We found our forever home through their exclusive network.\" Their story reflects the trusted, transparent service Horizon Estate provides to every client."
+  },
+  {
+    "category": "trust",
+    "source": "testimonials",
+    "content": "Michael Chen, a Real Estate Investor said: \"As an overseas investor, I needed a team I could fully trust. They managed everything remotely with complete transparency.\" Their story reflects the trusted, transparent service Horizon Estate provides to every client."
+  },
+  {
+    "category": "insights",
+    "source": "journal",
+    "content": "\"The Art of Luxury Interior Design\": Discover expert tips for crafting elegant interiors that blend luxury with functionality in modern real estate. This article is available on the Horizon Estate Property Journal."
+  },
+  {
+    "category": "insights",
+    "source": "journal",
+    "content": "\"Smart Home Technology Guide\": Explore cutting-edge smart home integrations that increase property value and enhance daily living. This article is available on the Horizon Estate Property Journal."
+  },
+  {
+    "category": "insights",
+    "source": "journal",
+    "content": "\"Creating Outdoor Living Spaces\": Transform your property's outdoor areas into stunning lifestyle extensions that captivate buyers. This article is available on the Horizon Estate Property Journal."
+  },
+  {
+    "category": "insights",
+    "source": "journal",
+    "content": "\"Fresh and Inviting Modern Facades\": Learn how premium facade design elevates curb appeal and maximizes first impression value. This article is available on the Horizon Estate Property Journal."
+  }
+]

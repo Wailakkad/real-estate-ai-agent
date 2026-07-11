@@ -1,0 +1,112 @@
+{
+  "properties": [
+    {
+      "title": "Horizon Marina Villa",
+      "location": "Dubai Marina, UAE",
+      "price": "$1,248,000",
+      "type": "For Sale",
+      "beds": 4,
+      "baths": 3,
+      "area": 320,
+      "description": "A stunning contemporary villa offering panoramic marina views, premium finishes throughout, private pool and landscaped garden. Ideal for discerning buyers seeking luxury waterfront living.",
+      "features": ["Private Pool", "Smart Home", "Sea View", "2 Parking"],
+      "image": "https://res.cloudinary.com/dhkyla1rv/image/upload/v1783517628/1048986938332426667.jpg"
+    },
+    {
+      "title": "Sky Residences Penthouse",
+      "location": "Downtown Dubai, UAE",
+      "price": "$2,850,000",
+      "type": "For Sale",
+      "beds": 5,
+      "baths": 4,
+      "area": 480,
+      "description": "An extraordinary penthouse with breathtaking city skyline views, bespoke interiors, and rooftop terrace access.",
+      "features": ["Rooftop Terrace", "Concierge", "City View", "3 Parking"],
+      "image": "https://res.cloudinary.com/dhkyla1rv/image/upload/v1783517632/da99e49077a9c7ef8587f2b4c689b0fe.jpg"
+    },
+    {
+      "title": "Elite Beachfront Mansion",
+      "location": "Palm Jumeirah, Dubai",
+      "price": "$5,400,000",
+      "type": "For Sale",
+      "beds": 6,
+      "baths": 7,
+      "area": 750,
+      "description": "An ultra-exclusive beachfront mansion with private beach access, custom infinity pool, cinema room, and luxury finishes.",
+      "features": ["Beachfront", "Infinity Pool", "Private Cinema", "Smart Security"],
+      "image": "https://res.cloudinary.com/dhkyla1rv/image/upload/v1783517637/861243128782592550.jpg"
+    },
+    {
+      "title": "Oasis Modern Estate",
+      "location": "Al Barari, Dubai",
+      "price": "$3,150,000",
+      "type": "For Sale",
+      "beds": 5,
+      "baths": 5,
+      "area": 520,
+      "description": "A beautiful oasis surrounded by lush greenery, featuring high ceilings, open-plan layouts, floor-to-ceiling windows, and smart automation.",
+      "features": ["Green Surroundings", "High Ceilings", "Solar Panels", "Gym Room"],
+      "image": "https://res.cloudinary.com/dhkyla1rv/image/upload/v1783517638/493636809176561658.jpg"
+    },
+    {
+      "title": "Sanctuary Heights Villa",
+      "location": "Emirates Hills, Dubai",
+      "price": "$4,890,000",
+      "type": "For Sale",
+      "beds": 6,
+      "baths": 6,
+      "area": 680,
+      "description": "A prestigious elevated estate overlooking the golf course, with high-end designer furniture, grand foyer, and expansive terraces.",
+      "features": ["Golf Course View", "Grand Foyer", "Expansive Terrace", "Wine Cellar"],
+      "image": "https://res.cloudinary.com/dhkyla1rv/image/upload/v1783503400/Modern_building_exterior_desert___202607081101_1.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "James Thornton",
+      "role": "First-time Buyer",
+      "quote": "The team guided us through every step of purchasing our first luxury apartment. Truly professional and transparent from day one."
+    },
+    {
+      "id": 2,
+      "name": "Elena Vasquez",
+      "role": "Property Seller",
+      "quote": "Sold my downtown penthouse in under two weeks at asking price. The marketing strategy and network they have is unmatched."
+    },
+    {
+      "id": 3,
+      "name": "David Okafor",
+      "role": "Luxury Home Buyers",
+      "quote": "Their knowledge of off-market listings saved us months of searching. We found our forever home through their exclusive network."
+    },
+    {
+      "id": 4,
+      "name": "Michael Chen",
+      "role": "Real Estate Investor",
+      "quote": "As an overseas investor, I needed a team I could fully trust. They managed everything remotely with complete transparency."
+    }
+  ],
+  "journal": [
+    {
+      "id": 1,
+      "title": "The Art of Luxury Interior Design",
+      "description": "Discover expert tips for crafting elegant interiors that blend luxury with functionality in modern real estate."
+    },
+    {
+      "id": 2,
+      "title": "Smart Home Technology Guide",
+      "description": "Explore cutting-edge smart home integrations that increase property value and enhance daily living."
+    },
+    {
+      "id": 3,
+      "title": "Creating Outdoor Living Spaces",
+      "description": "Transform your property's outdoor areas into stunning lifestyle extensions that captivate buyers."
+    },
+    {
+      "id": 4,
+      "title": "Fresh and Inviting Modern Facades",
+      "description": "Learn how premium facade design elevates curb appeal and maximizes first impression value."
+    }
+  ]
+}

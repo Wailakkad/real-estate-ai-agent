@@ -1,0 +1,57 @@
+import { Router, Request, Response } from "express";
+import { supabase } from "../lib/supabase";
+import { getEmbedding } from "../lib/nvidiaEmbeddings";
+import { splitTextIntoChunks } from "../lib/textSplitter";
+
+const router = Router();
+
+router.post("/", async (req: Request, res: Response) => {
+  try {
+    const adminKey = req.headers["x-admin-key"];
+    if (adminKey !== process.env.ADMIN_INGEST_KEY) {
+      res.status(401).json({ error: "Unauthorized" });
+      return;
+    }
+
+    const { content, source, category } = req.body;
+    if (!content) {
+      res.status(400).json({ error: "content is required" });
+      return;
+    }
+
+    const chunks = splitTextIntoChunks(content);
+    const results: { chunk: string; ok: boolean; error?: string }[] = [];
+
+    for (const chunk of chunks) {
+      try {
+        const embedding = await getEmbedding(chunk);
+        const { error } = await supabase.from("documents").insert({
+          content: chunk,
+          embedding,
+          source: source || "manual",
+          category: category || "general",
+          metadata: {},
+        });
+
+        results.push({ chunk: chunk.slice(0, 60), ok: !error, error: error?.message });
+      } catch (err: any) {
+        results.push({ chunk: chunk.slice(0, 60), ok: false, error: err.message });
+      }
+    }
+
+    const failed = results.filter((r) => !r.ok);
+    if (failed.length > 0) {
+      console.error("Ingest failures:", failed);
+    }
+
+    res.json({
+      message: `Ingested ${results.length} chunk(s)`,
+      results,
+    });
+  } catch (err: any) {
+    console.error("Ingest error:", err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+export default router;

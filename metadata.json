@@ -1,0 +1,6 @@
+{
+  "name": "Horizon Estate",
+  "description": "A premium luxury real estate hero section with custom animations and a modern architectural design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
