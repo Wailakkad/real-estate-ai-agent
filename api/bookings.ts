@@ -1,5 +1,5 @@
 import { VercelRequest, VercelResponse } from "@vercel/node";
-import { supabase } from "./lib/supabase";
+import { supabase } from "./lib/supabase.js";
 
 function parseDate(raw: string): string | null {
   const lower = raw.toLowerCase().trim();

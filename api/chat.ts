@@ -1,7 +1,7 @@
 import { VercelRequest, VercelResponse } from "@vercel/node";
-import { supabase } from "./lib/supabase";
-import { getEmbedding } from "./lib/nvidiaEmbeddings";
-import { chatCompletion } from "./lib/groq";
+import { supabase } from "./lib/supabase.js";
+import { getEmbedding } from "./lib/nvidiaEmbeddings.js";
+import { chatCompletion } from "./lib/groq.js";
 
 const SYSTEM_PROMPT = `You are the Horizon Estate AI Concierge — a helpful, friendly assistant for a luxury Dubai real estate agency.
 

@@ -1,14 +1,6 @@
 const GROQ_BASE = "https://api.groq.com/openai/v1";
 
-interface GroqMessage {
-  role: "system" | "user" | "assistant";
-  content: string;
-}
-
-export async function chatCompletion(
-  messages: GroqMessage[],
-  options?: { temperature?: number; max_tokens?: number }
-): Promise<string> {
+export async function chatCompletion(messages, options = {}) {
   const apiKey = process.env.GROQ_API_KEY;
   if (!apiKey) {
     throw new Error("GROQ_API_KEY not set");
@@ -23,8 +15,8 @@ export async function chatCompletion(
     body: JSON.stringify({
       model: "llama-3.3-70b-versatile",
       messages,
-      temperature: options?.temperature ?? 0.3,
-      max_tokens: options?.max_tokens ?? 1024,
+      temperature: options.temperature ?? 0.3,
+      max_tokens: options.max_tokens ?? 1024,
     }),
   });
 
